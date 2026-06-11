@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="agrinho, sustentabilidade, agro, tecnologia">
+    <title>Smart Soja - Agro Forte, Futuro Sustentável</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-container">
+            <h1 class="logo">Smart<span>Soja</span></h1>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#pilares">Pilares</a></li>
+                    <li><a href="#simulador">Simulador</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+            <button id="toggle-dark-mode" class="btn-accessibility" aria-label="Alternar modo escuro">🌓 Modo Escuro</button>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero-section">
+        <div class="hero-content">
+            <h2 id="saudacao">Bem-vindo ao Futuro do Campo!</h2>
+            <p>Descubra como equilibrar a alta produtividade agrícola com a preservação ambiental através da tecnologia e inovação.</p>
+            <div class="user-box">
+                <label for="username">Insira seu nome para personalizar a experiência:</label>
+                <div class="input-group">
+                    <input type="text" id="username" placeholder="Seu nome aqui...">
+                    <button id="btn-salvar-nome">Salvar</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pilares" class="content-section">
+        <h2 class="section-title">Pilares do Agro Sustentável</h2>
+        <div class="cards-grid">
+            <div class="card">
+                <h3>🔄 Rotação de Culturas</h3>
+                <p>Preserva os nutrientes do solo, reduz pragas naturalmente e evita o desgaste contínuo da terra, garantindo safras futuras.</p>
+            </div>
+            <div class="card">
+                <h3>💧 Manejo de Água</h3>
+                <p>Uso de irrigação inteligente por gotejamento e sensores de umidade para evitar o desperdício de recursos hídricos.</p>
+            </div>
+            <div class="card">
+                <h3>🚜 Tecnologia de Precisão</h3>
+                <p>Aplicação localizada de insumos utilizando drones e inteligência artificial, reduzindo o impacto ambiental e os custos.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="simulador" class="interactive-section">
+        <div class="simulador-container">
+            <h2>Simulador de Eficiência Ecológica</h2>
+            <p>Selecione as práticas que você adotaria na sua fazenda e veja seu nível de sustentabilidade em tempo real!</p>
+            
+            <div class="options-container">
+                <label class="checkbox-label">
+                    <input type="checkbox" class="eco-option" value="30"> Uso de Drones para monitoramento (+30 pontos)
+                </label>
+                <label class="checkbox-label">
+                    <input type="checkbox" class="eco-option" value="40"> Plantio Direto e Rotação (+40 pontos)
+                </label>
+                <label class="checkbox-label">
+                    <input type="checkbox" class="eco-option" value="30"> Energia Solar na propriedade (+30 pontos)
+                </label>
+            </div>
+
+            <div class="score-board">
+                <p>Pontuação de Sustentabilidade: <span id="score-counter">0</span> / 100</p>
+                <p id="score-feedback" class="feedback-text">Selecione as opções acima para calcular.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contato" class="main-footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Smart Soja. Conteúdo 100% autoral desenvolvido para o Projeto Agrinho.</p>
+            <p><strong>Tema:</strong> Agro forte, futuro sustentável: equilíbrio entre produção e meio ambiente.</p>
+            <p class="credits">Mídias e ícones customizados no Canva. Código desenvolvido por estudantes do Ensino Médio.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
